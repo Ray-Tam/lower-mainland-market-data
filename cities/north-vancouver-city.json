@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "retrieved_at": "2026-12-03T01:57:17Z",
+  "retrieved_at": "2026-12-03T03:27:30Z",
   "source": {
     "publisher": "Statistics Canada",
     "product": "Census Profile, 2021 Census of Population: Census subdivisions, British Columbia",
@@ -230,7 +230,7 @@
           "characteristic_id": "1403",
           "label": "Dwelling provided by the local government, First Nation or Indian band",
           "count": 0,
-          "proportion": 0,
+          "proportion": 0.0,
           "denominator": 27295
         }
       ],
