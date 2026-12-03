@@ -1,0 +1,591 @@
+{
+  "schema_version": "2.0.0",
+  "retrieved_at": "2026-12-03T01:57:07Z",
+  "source": {
+    "publisher": "Statistics Canada",
+    "product": "Census Profile, 2021 Census of Population: Census subdivisions, British Columbia",
+    "catalogue_number": "98-401-X2021025",
+    "product_url": "https://www150.statcan.gc.ca/n1/en/catalogue/98-401-X2021025",
+    "api_url": "https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/data/STC_CP,DF_CSD,1.3/A5.2021A00055915025.1..1?format=csv",
+    "licence": "Statistics Canada Open Licence",
+    "census_year": 2021,
+    "dataflow": {
+      "agency": "STC_CP",
+      "id": "DF_CSD",
+      "version": "1.3"
+    },
+    "dsd": {
+      "agency": "STC_CP",
+      "id": "DSD_CSD",
+      "version": "1.3"
+    }
+  },
+  "geography": {
+    "slug": "burnaby",
+    "display_name": "Burnaby",
+    "csduid": "5915025",
+    "dguid": "2021A00055915025",
+    "official_type": "City",
+    "official_name": "Burnaby",
+    "official_description": "Burnaby, City [Census subdivision], British Columbia",
+    "geography_level": "Census subdivision (CSD)",
+    "province": "British Columbia"
+  },
+  "metrics": {
+    "population_2021": 249125,
+    "occupied_private_dwellings": 101136,
+    "construction_period": {
+      "total": 101135,
+      "bands": [
+        {
+          "characteristic_id": "1427",
+          "label": "1960 or before",
+          "count": 11045,
+          "proportion": 0.10921,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1428",
+          "label": "1961 to 1980",
+          "count": 24810,
+          "proportion": 0.245316,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1429",
+          "label": "1981 to 1990",
+          "count": 14235,
+          "proportion": 0.140752,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1430",
+          "label": "1991 to 2000",
+          "count": 14465,
+          "proportion": 0.143027,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1431",
+          "label": "2001 to 2005",
+          "count": 6435,
+          "proportion": 0.063628,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1432",
+          "label": "2006 to 2010",
+          "count": 9405,
+          "proportion": 0.092995,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1433",
+          "label": "2011 to 2015",
+          "count": 8035,
+          "proportion": 0.079448,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1434",
+          "label": "2016 to 2021",
+          "count": 12710,
+          "proportion": 0.125674,
+          "denominator": 101135
+        }
+      ],
+      "thresholds": [
+        {
+          "key": "1980_or_earlier",
+          "included_characteristic_ids": [
+            "1427",
+            "1428"
+          ],
+          "included_bands": [
+            "1960 or before",
+            "1961 to 1980"
+          ],
+          "count": 35855,
+          "proportion": 0.354526,
+          "denominator": 101135
+        },
+        {
+          "key": "1990_or_earlier",
+          "included_characteristic_ids": [
+            "1427",
+            "1428",
+            "1429"
+          ],
+          "included_bands": [
+            "1960 or before",
+            "1961 to 1980",
+            "1981 to 1990"
+          ],
+          "count": 50090,
+          "proportion": 0.495279,
+          "denominator": 101135
+        },
+        {
+          "key": "2000_or_earlier",
+          "included_characteristic_ids": [
+            "1427",
+            "1428",
+            "1429",
+            "1430"
+          ],
+          "included_bands": [
+            "1960 or before",
+            "1961 to 1980",
+            "1981 to 1990",
+            "1991 to 2000"
+          ],
+          "count": 64555,
+          "proportion": 0.638305,
+          "denominator": 101135
+        }
+      ],
+      "category_sum_minus_total": 5,
+      "warning": "Dwelling construction period is not the age of installed windows."
+    },
+    "dwelling_types": {
+      "total": 101140,
+      "categories": [
+        {
+          "characteristic_id": "42",
+          "label": "Single-detached house",
+          "count": 19080,
+          "proportion": 0.188649,
+          "denominator": 101140
+        },
+        {
+          "characteristic_id": "43",
+          "label": "Semi-detached house",
+          "count": 2885,
+          "proportion": 0.028525,
+          "denominator": 101140
+        },
+        {
+          "characteristic_id": "44",
+          "label": "Row house",
+          "count": 8770,
+          "proportion": 0.086711,
+          "denominator": 101140
+        },
+        {
+          "characteristic_id": "45",
+          "label": "Apartment or flat in a duplex",
+          "count": 16650,
+          "proportion": 0.164623,
+          "denominator": 101140
+        },
+        {
+          "characteristic_id": "46",
+          "label": "Apartment in a building that has fewer than five storeys",
+          "count": 23835,
+          "proportion": 0.235663,
+          "denominator": 101140
+        },
+        {
+          "characteristic_id": "47",
+          "label": "Apartment in a building that has five or more storeys",
+          "count": 29715,
+          "proportion": 0.293801,
+          "denominator": 101140
+        },
+        {
+          "characteristic_id": "48",
+          "label": "Other single-attached house",
+          "count": 195,
+          "proportion": 0.001928,
+          "denominator": 101140
+        },
+        {
+          "characteristic_id": "49",
+          "label": "Movable dwelling",
+          "count": 5,
+          "proportion": 0.000049,
+          "denominator": 101140
+        }
+      ],
+      "category_sum_minus_total": -5
+    },
+    "tenure": {
+      "total": 101135,
+      "categories": [
+        {
+          "characteristic_id": "1401",
+          "label": "Owner",
+          "count": 61185,
+          "proportion": 0.604983,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1402",
+          "label": "Renter",
+          "count": 39950,
+          "proportion": 0.395017,
+          "denominator": 101135
+        },
+        {
+          "characteristic_id": "1403",
+          "label": "Dwelling provided by the local government, First Nation or Indian band",
+          "count": 0,
+          "proportion": 0,
+          "denominator": 101135
+        }
+      ],
+      "category_sum_minus_total": 0
+    },
+    "median_household_total_income_2020": 83000,
+    "dwelling_condition": {
+      "available": true,
+      "major_repairs_count": 6045,
+      "total_assessed_dwellings": 101135,
+      "major_repairs_proportion": 0.059772
+    },
+    "language_statistics": {
+      "language_cantonese": [
+        {
+          "characteristic_id": "676",
+          "label": "Yue (Cantonese)",
+          "value": 28060,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "670",
+          "parent_chain": [
+            {
+              "characteristic_id": "670",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "669",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "476",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "384",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "380",
+              "label": "Single responses"
+            },
+            {
+              "characteristic_id": "379",
+              "label": "Total - Mother tongue for the total population excluding institutional residents - 100% data"
+            }
+          ],
+          "release_date": "2022-08-17",
+          "flag": null
+        },
+        {
+          "characteristic_id": "1018",
+          "label": "Yue (Cantonese)",
+          "value": 19090,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "1012",
+          "parent_chain": [
+            {
+              "characteristic_id": "1012",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "1011",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "818",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "726",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "722",
+              "label": "Single responses"
+            },
+            {
+              "characteristic_id": "721",
+              "label": "Total - Language spoken most often at home for the total population excluding institutional residents - 100% data"
+            }
+          ],
+          "release_date": "2022-08-17",
+          "flag": null
+        },
+        {
+          "characteristic_id": "1360",
+          "label": "Yue (Cantonese)",
+          "value": 35915,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "1354",
+          "parent_chain": [
+            {
+              "characteristic_id": "1354",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "1353",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "1160",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "1068",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "1064",
+              "label": "Total - Knowledge of languages for the population in private households - 25% sample data"
+            }
+          ],
+          "release_date": "2022-08-17",
+          "flag": null
+        },
+        {
+          "characteristic_id": "2549",
+          "label": "Yue (Cantonese)",
+          "value": 2525,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "2543",
+          "parent_chain": [
+            {
+              "characteristic_id": "2543",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "2542",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "2387",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "2298",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "2294",
+              "label": "Single responses"
+            },
+            {
+              "characteristic_id": "2293",
+              "label": "Total - Language used most often at work for the population aged 15 years and over who worked since January 1, 2020, in private households, 2021 Census - 25% sample data"
+            }
+          ],
+          "release_date": "2022-11-30",
+          "flag": null
+        }
+      ],
+      "language_mandarin": [
+        {
+          "characteristic_id": "672",
+          "label": "Mandarin",
+          "value": 31710,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "670",
+          "parent_chain": [
+            {
+              "characteristic_id": "670",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "669",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "476",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "384",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "380",
+              "label": "Single responses"
+            },
+            {
+              "characteristic_id": "379",
+              "label": "Total - Mother tongue for the total population excluding institutional residents - 100% data"
+            }
+          ],
+          "release_date": "2022-08-17",
+          "flag": null
+        },
+        {
+          "characteristic_id": "1014",
+          "label": "Mandarin",
+          "value": 25565,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "1012",
+          "parent_chain": [
+            {
+              "characteristic_id": "1012",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "1011",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "818",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "726",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "722",
+              "label": "Single responses"
+            },
+            {
+              "characteristic_id": "721",
+              "label": "Total - Language spoken most often at home for the total population excluding institutional residents - 100% data"
+            }
+          ],
+          "release_date": "2022-08-17",
+          "flag": null
+        },
+        {
+          "characteristic_id": "1356",
+          "label": "Mandarin",
+          "value": 47170,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "1354",
+          "parent_chain": [
+            {
+              "characteristic_id": "1354",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "1353",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "1160",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "1068",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "1064",
+              "label": "Total - Knowledge of languages for the population in private households - 25% sample data"
+            }
+          ],
+          "release_date": "2022-08-17",
+          "flag": null
+        },
+        {
+          "characteristic_id": "2545",
+          "label": "Mandarin",
+          "value": 4020,
+          "gender_id": "1",
+          "gender": "Total",
+          "statistic_id": "1",
+          "statistic": "Counts",
+          "parent_id": "2543",
+          "parent_chain": [
+            {
+              "characteristic_id": "2543",
+              "label": "Chinese languages"
+            },
+            {
+              "characteristic_id": "2542",
+              "label": "Sino-Tibetan languages"
+            },
+            {
+              "characteristic_id": "2387",
+              "label": "Non-Indigenous languages"
+            },
+            {
+              "characteristic_id": "2298",
+              "label": "Non-official languages"
+            },
+            {
+              "characteristic_id": "2294",
+              "label": "Single responses"
+            },
+            {
+              "characteristic_id": "2293",
+              "label": "Total - Language used most often at work for the population aged 15 years and over who worked since January 1, 2020, in private households, 2021 Census - 25% sample data"
+            }
+          ],
+          "release_date": "2022-11-30",
+          "flag": null
+        }
+      ],
+      "do_not_sum_across_concepts": true
+    }
+  },
+  "indicator_definitions": {
+    "proportion": "Numerator divided by the explicitly stored denominator in the same metric.",
+    "rounding": "Statistics Canada counts are independently rounded; category sums can differ slightly from published totals.",
+    "construction_period": "Period in which the dwelling was constructed; it does not measure window age.",
+    "language_statistics": "Separate official Census language concepts with parent chains. Rows must not be added together.",
+    "income": "Median total income of household in 2020, in Canadian dollars."
+  },
+  "source_csv_columns": [
+    "DATAFLOW",
+    "FREQ",
+    "TIME_PERIOD",
+    "REF_AREA",
+    "GENDER",
+    "CHARACTERISTIC",
+    "STATISTIC",
+    "OBS_VALUE",
+    "DECIMALS",
+    "FLAG",
+    "TOPIC",
+    "NOTE",
+    "RELEASE_DATE",
+    "GEO_LEVEL",
+    "ALT_GEO_CODE",
+    "GEO_DESC",
+    "PROV_TERR",
+    "DATA_QUALITY_FLAG",
+    "TNR_LF",
+    "TNR_SF",
+    "CI_LOW",
+    "CI_HIGH"
+  ],
+  "publication": {
+    "publisher": "Statistics Canada",
+    "product": "Census Profile, 2021 Census of Population",
+    "reference_date": "2021",
+    "source_notice": "Source: Statistics Canada, Census Profile, 2021 Census of Population, 2021. Reproduced and distributed on an \"as is\" basis with the permission of Statistics Canada.",
+    "adaptation_notice": "Adapted from Statistics Canada, Census Profile, 2021 Census of Population, 2021. This does not constitute an endorsement by Statistics Canada of this product.",
+    "licence": "Statistics Canada Open Licence",
+    "licence_url": "https://www.statcan.gc.ca/en/reference/licence",
+    "privacy_scope": "Public aggregate Census subdivision statistics only."
+  }
+}
