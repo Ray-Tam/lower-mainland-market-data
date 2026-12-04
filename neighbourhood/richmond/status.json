@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0-richmond-da-update-status",
+  "dataset_id": "statcan-2021-richmond-da",
+  "status": "unchanged",
+  "data_changed": false,
+  "last_checked_at": "2026-12-04T16:36:32Z",
+  "last_successful_update_at": "2026-12-04T16:36:32Z",
+  "census_year": 2021,
+  "active_census_year": 2021,
+  "available_census_years": [
+    2021
+  ],
+  "reserved_census_years": [
+    2026
+  ],
+  "da_count": 258,
+  "source": {
+    "publisher": "Statistics Canada",
+    "dataflow": "STC_CP:DF_DA(1.3)",
+    "dsd": "STC_CP:DSD_DA(1.3)"
+  },
+  "failure_reason": null
+}
