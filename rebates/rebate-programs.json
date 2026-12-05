@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0-public-rebates",
+  "dataset_id": "lower-mainland-government-rebates",
+  "version_id": "rebates-2026-12-05",
+  "verified_on": "2026-12-05",
+  "currency": "CAD",
+  "validity": {
+    "official_expiry_known": false,
+    "valid_until": null,
+    "reverify_before_quote": true,
+    "note": "Verified-on date is not a guarantee that a program remains open. Check the linked official source before quoting."
+  },
+  "status_definitions": {
+    "current": "Currently listed subject to stated eligibility and fresh verification.",
+    "paused": "Not accepting the relevant new applications at the verified date.",
+    "closed": "Closed or closed to new applications; historical reference only.",
+    "unverified": "Must not be presented as a confirmed offer."
+  },
+  "programs": [
+    {
+      "program_id": "hrr_windows",
+      "name": "Home Renovation Rebate Program — Tier 2 windows and doors",
+      "status": "current",
+      "quote_policy": "conditional_only",
+      "policy_effective_invoice_date": "2026-12-01",
+      "funding": {"per_opening": 100, "maximum_per_home": 2000, "deadline_months_from_invoice": 6},
+      "technical_thresholds": {"maximum_u_factor_metric": 1.22},
+      "eligibility_summary": ["Eligible primary heating and utility account", "Existing exterior openings; skylights excluded", "Licensed contractor and certified products", "Paid invoice and product labels"],
+      "applicable_cities": [
+        {"city": "Richmond", "applicability": "conditional"}, {"city": "Vancouver", "applicability": "excluded"},
+        {"city": "Burnaby", "applicability": "conditional"}, {"city": "Delta", "applicability": "conditional"},
+        {"city": "Surrey", "applicability": "conditional"}, {"city": "Coquitlam", "applicability": "conditional"},
+        {"city": "New Westminster", "applicability": "conditional_heating_review"},
+        {"city": "North Vancouver District", "applicability": "conditional"},
+        {"city": "North Vancouver City", "applicability": "conditional"},
+        {"city": "West Vancouver", "applicability": "conditional"}, {"city": "White Rock", "applicability": "conditional"}
+      ],
+      "official_sources": [
+        {"publisher": "Better Homes BC", "url": "https://betterhomesbc.ca/learn-about-programs/home-renovation-rebate-program/home-renovation-rebate-program-requirements/"},
+        {"publisher": "BC Hydro", "url": "https://app.bchydro.com/hero"}
+      ]
+    },
+    {
+      "program_id": "fortis_income_windows",
+      "name": "FortisBC income-qualified window and door rebates",
+      "status": "unverified",
+      "quote_policy": "do_not_quote",
+      "funding": {"per_opening_maximum": 750, "maximum_per_home": 7500, "deadline_months_from_invoice": 6},
+      "technical_thresholds": {"maximum_u_factor_metric": 1.22, "minimum_home_age_years": 10, "maximum_area_sqft": 3500, "assessed_value_exclusive_max": 1200000},
+      "income_exclusive_max_by_household_size": {"1": 51100, "2": 63600, "3": 78200, "4": 94900, "5": 107600, "6": 121400, "7_plus": 135100},
+      "eligibility_summary": ["Eligible FortisBC account and primary heating", "Owner on account and only one BC property", "Income proof", "Licensed contractor and certified replacement exterior windows and frames"],
+      "applicable_cities": [
+        {"city": "Richmond", "applicability": "requires_verification"}, {"city": "Vancouver", "applicability": "requires_verification"},
+        {"city": "Burnaby", "applicability": "requires_verification"}, {"city": "Delta", "applicability": "requires_verification"},
+        {"city": "Surrey", "applicability": "requires_verification"}, {"city": "Coquitlam", "applicability": "requires_verification"},
+        {"city": "New Westminster", "applicability": "requires_verification"},
+        {"city": "North Vancouver District", "applicability": "requires_verification"},
+        {"city": "North Vancouver City", "applicability": "requires_verification"},
+        {"city": "West Vancouver", "applicability": "requires_verification"}, {"city": "White Rock", "applicability": "requires_verification"}
+      ],
+      "official_sources": [{"publisher": "FortisBC", "url": "https://www.fortisbc.com/rebates/detail/window-and-door-rebates-income-qualified"}]
+    },
+    {
+      "program_id": "cleanbc_esp",
+      "name": "CleanBC Better Homes Energy Savings Program",
+      "status": "paused",
+      "quote_policy": "historical_only",
+      "historical_funding": {"per_opening_maximum": 950, "maximum_per_home": 9500},
+      "applicable_cities": [{"city_scope": "Lower Mainland supported cities", "applicability": "not_accepting_new_applications"}],
+      "official_sources": [{"publisher": "Better Homes BC", "url": "https://betterhomesbc.ca/learn-about-programs/energy-savings-program/energy-savings-program-requirements/"}]
+    },
+    {
+      "program_id": "federal_grant",
+      "name": "Canada Greener Homes Grant",
+      "status": "closed",
+      "quote_policy": "historical_only",
+      "applicable_cities": [{"city_scope": "Canada", "applicability": "closed"}],
+      "official_sources": [{"publisher": "Government of Canada", "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative.html"}]
+    },
+    {
+      "program_id": "federal_loan",
+      "name": "Canada Greener Homes Loan",
+      "status": "closed",
+      "quote_policy": "historical_only",
+      "applicable_cities": [{"city_scope": "Canada", "applicability": "closed_to_new_applications"}],
+      "official_sources": [{"publisher": "Government of Canada", "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative.html"}]
+    }
+  ],
+  "licence_and_reuse": {
+    "content": "Structured factual summary with links to official sources; no copied webpage text is included.",
+    "source_terms": "Users must follow the terms of each linked official source.",
+    "disclaimer": "This dataset is not eligibility, legal, tax, product certification or quotation advice."
+  }
+}

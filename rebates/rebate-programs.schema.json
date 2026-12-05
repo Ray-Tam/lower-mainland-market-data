@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ray-tam.github.io/lower-mainland-market-data/rebates/rebate-programs.schema.json",
+  "type": "object",
+  "required": ["schema_version", "dataset_id", "version_id", "verified_on", "validity", "status_definitions", "programs"],
+  "properties": {
+    "schema_version": {"const": "1.0.0-public-rebates"},
+    "dataset_id": {"const": "lower-mainland-government-rebates"},
+    "version_id": {"type": "string"},
+    "verified_on": {"type": "string", "format": "date"},
+    "validity": {"type": "object", "required": ["official_expiry_known", "valid_until", "reverify_before_quote"]},
+    "programs": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["program_id", "name", "status", "quote_policy", "applicable_cities", "official_sources"],
+        "properties": {
+          "status": {"enum": ["current", "paused", "closed", "unverified"]},
+          "quote_policy": {"enum": ["conditional_only", "do_not_quote", "historical_only"]},
+          "official_sources": {"type": "array", "minItems": 1}
+        }
+      }
+    }
+  }
+}

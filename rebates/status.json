@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0-public-rebates-status",
+  "dataset_id": "lower-mainland-government-rebates",
+  "version_id": "rebates-2026-12-05",
+  "last_verified_on": "2026-12-05",
+  "last_successful_publish_on": "2026-12-05",
+  "publication_status": "success",
+  "data_changed": true,
+  "using_previous_valid_version": false,
+  "official_expiry_known": false,
+  "valid_until": null,
+  "reverify_before_quote": true,
+  "automatic_schedule_enabled": false,
+  "failure_policy": "Retain the previous valid public version and do not replace it with empty, invalid or partially validated data."
+}

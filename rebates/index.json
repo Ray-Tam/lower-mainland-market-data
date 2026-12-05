@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0-public-rebates-index",
+  "dataset_id": "lower-mainland-government-rebates",
+  "version_id": "rebates-2026-12-05",
+  "verified_on": "2026-12-05",
+  "status": "published",
+  "program_count": 5,
+  "supported_city_count": 11,
+  "files": {
+    "programs": "rebate-programs.json",
+    "schema": "rebate-programs.schema.json",
+    "status": "status.json"
+  },
+  "fallback_policy": "Publish only after validation succeeds; a failed future publication must leave the previous valid files unchanged."
+}
