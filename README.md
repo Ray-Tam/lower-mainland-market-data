@@ -6,6 +6,16 @@ Verified public aggregate market data for 11 Lower Mainland census subdivisions,
 
 - `market-index.json`
 - `cities/*.json`
+- `neighbourhood/richmond/*`
+- `streets/richmond/index.json`
+- `streets/richmond/da-index.json`
+- `streets/richmond/das/{DAUID}.geojson`
+
+The Richmond street endpoints are derived solely from the Statistics Canada
+2021 Road Network File. Mobile clients can load the small street and DA indexes
+first, then request only the selected DA's road segments. The validated full
+network remains in the private pipeline; all public DA relationships are
+available through the partitioned files.
 
 This repository contains only approved public JSON outputs and documentation. It does not contain pipeline source code, credentials, customer records, quotations, commissions, private sales data, or internal business processes.
 
