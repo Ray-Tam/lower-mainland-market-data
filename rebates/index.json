@@ -9,7 +9,13 @@
   "files": {
     "programs": "rebate-programs.json",
     "schema": "rebate-programs.schema.json",
-    "status": "status.json"
+    "status": "status.json",
+    "monitor_status": "monitor-status.json"
   },
-  "fallback_policy": "Publish only after validation succeeds; a failed future publication must leave the previous valid files unchanged."
+  "fallback_policy": "Publish only after validation succeeds; a failed future publication must leave the previous valid files unchanged.",
+  "monitoring": {
+    "schedule": "daily at 16:43 UTC",
+    "manual_trigger_supported": true,
+    "policy_values_auto_updated": false
+  }
 }
