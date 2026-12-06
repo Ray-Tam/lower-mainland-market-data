@@ -1,37 +1,40 @@
 {
   "schema_version": "1.0.0-public-rebate-monitor",
   "dataset_id": "lower-mainland-government-rebates-monitor",
-  "checked_at": "2026-12-06T04:58:05Z",
+  "checked_at": "2026-12-06T05:00:43Z",
   "last_successful_check_at": null,
   "overall_status": "fetch_failed",
-  "using_previous_valid_fingerprints": true,
+  "using_previous_valid_fingerprints": false,
   "programs": [
     {
       "program_id": "hrr_windows",
-      "monitor_status": "verification_required",
-      "status_override": "unverified",
-      "quote_policy_override": "do_not_quote",
-      "requires_manual_verification": true,
+      "monitor_status": "unchanged",
+      "status_override": null,
+      "quote_policy_override": null,
+      "requires_manual_verification": false,
       "source_count": 2,
-      "failed_source_count": 0
+      "failed_source_count": 0,
+      "using_previous_valid_source_count": 0
     },
     {
       "program_id": "fortis_income_windows",
-      "monitor_status": "verification_required",
-      "status_override": "unverified",
-      "quote_policy_override": "do_not_quote",
-      "requires_manual_verification": true,
+      "monitor_status": "unchanged",
+      "status_override": null,
+      "quote_policy_override": null,
+      "requires_manual_verification": false,
       "source_count": 1,
-      "failed_source_count": 0
+      "failed_source_count": 0,
+      "using_previous_valid_source_count": 0
     },
     {
       "program_id": "cleanbc_esp",
-      "monitor_status": "verification_required",
-      "status_override": "unverified",
-      "quote_policy_override": "do_not_quote",
-      "requires_manual_verification": true,
+      "monitor_status": "unchanged",
+      "status_override": null,
+      "quote_policy_override": null,
+      "requires_manual_verification": false,
       "source_count": 1,
-      "failed_source_count": 0
+      "failed_source_count": 0,
+      "using_previous_valid_source_count": 0
     },
     {
       "program_id": "federal_grant",
@@ -40,7 +43,8 @@
       "quote_policy_override": null,
       "requires_manual_verification": false,
       "source_count": 1,
-      "failed_source_count": 1
+      "failed_source_count": 1,
+      "using_previous_valid_source_count": 0
     },
     {
       "program_id": "federal_loan",
@@ -49,7 +53,8 @@
       "quote_policy_override": null,
       "requires_manual_verification": false,
       "source_count": 1,
-      "failed_source_count": 1
+      "failed_source_count": 1,
+      "using_previous_valid_source_count": 0
     }
   ],
   "publication": {
