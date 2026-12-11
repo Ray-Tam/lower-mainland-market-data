@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0-public-rebate-monitor",
   "dataset_id": "lower-mainland-government-rebates-monitor",
-  "checked_at": "2026-12-10T06:26:55Z",
+  "checked_at": "2026-12-11T08:14:12Z",
   "last_successful_check_at": null,
   "overall_status": "fetch_failed",
   "using_previous_valid_fingerprints": false,
