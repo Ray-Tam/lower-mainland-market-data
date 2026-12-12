@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0-public-rebate-monitor",
   "dataset_id": "lower-mainland-government-rebates-monitor",
-  "checked_at": "2026-12-11T08:14:12Z",
-  "last_successful_check_at": null,
-  "overall_status": "fetch_failed",
+  "checked_at": "2026-12-12T08:27:17Z",
+  "last_successful_check_at": "2026-12-12T08:27:17Z",
+  "overall_status": "verification_required",
   "using_previous_valid_fingerprints": false,
   "programs": [
     {
@@ -38,22 +38,22 @@
     },
     {
       "program_id": "federal_grant",
-      "monitor_status": "fetch_failed",
-      "status_override": null,
-      "quote_policy_override": null,
-      "requires_manual_verification": false,
+      "monitor_status": "verification_required",
+      "status_override": "unverified",
+      "quote_policy_override": "do_not_quote",
+      "requires_manual_verification": true,
       "source_count": 1,
-      "failed_source_count": 1,
+      "failed_source_count": 0,
       "using_previous_valid_source_count": 0
     },
     {
       "program_id": "federal_loan",
-      "monitor_status": "fetch_failed",
+      "monitor_status": "unchanged",
       "status_override": null,
       "quote_policy_override": null,
       "requires_manual_verification": false,
       "source_count": 1,
-      "failed_source_count": 1,
+      "failed_source_count": 0,
       "using_previous_valid_source_count": 0
     }
   ],
