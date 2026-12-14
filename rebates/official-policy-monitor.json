@@ -1,0 +1,244 @@
+{
+  "schema_version": "2.0.0-public-rebate-monitor",
+  "dataset_id": "lower-mainland-government-rebates-monitor",
+  "checked_at": "2026-12-14T06:20:44Z",
+  "last_successful_check_at": "2026-12-14T06:20:44Z",
+  "last_automatic_verification_at": "2026-12-14T06:20:44Z",
+  "next_scheduled_check_at": "2026-12-14T16:43:00Z",
+  "schedule_timezone": "America/Vancouver",
+  "policy_version_id": "official-05a4db6b1fbb17721368",
+  "overall_status": "official_verified",
+  "programs": [
+    {
+      "program_id": "hrr_windows",
+      "monitor_status": "official_verified",
+      "reason": null,
+      "status_override": "current",
+      "quote_policy_override": null,
+      "last_verified_at": "2026-12-14T06:20:44Z",
+      "last_connection_at": "2026-12-14T06:20:44Z",
+      "valid_through": "2026-12-17T06:20:44Z",
+      "policy_expired": false,
+      "verified_policy": {
+        "status": "current",
+        "funding": {
+          "per_opening": 100,
+          "maximum_per_home": 2000,
+          "deadline_months_from_invoice": 6
+        },
+        "technical_thresholds": {
+          "maximum_u_factor_metric": 1.22
+        },
+        "policy_effective_invoice_date": "2026-12-01",
+        "eligibility_rule": "hrr_utility_vancouver_excluded",
+        "version_id": "official-f91c5616bcaeff250d50"
+      },
+      "change_history": [
+        {
+          "at": "2026-12-14T06:20:44Z",
+          "previous_version": null,
+          "version_id": "official-f91c5616bcaeff250d50",
+          "changed_fields": [
+            "eligibility_rule",
+            "funding",
+            "policy_effective_invoice_date",
+            "status",
+            "technical_thresholds"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://betterhomesbc.ca/learn-about-programs/home-renovation-rebate-program/home-renovation-rebate-program-requirements/",
+          "status": "official_verified",
+          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+        },
+        {
+          "url": "https://www.bchydro.com/powersmart/residential/rebates-programs/home-renovation/renovating-windows-and-doors.html",
+          "status": "official_verified",
+          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+        }
+      ]
+    },
+    {
+      "program_id": "fortis_income_windows",
+      "monitor_status": "official_verified",
+      "reason": null,
+      "status_override": "current",
+      "quote_policy_override": null,
+      "last_verified_at": "2026-12-14T06:20:44Z",
+      "last_connection_at": "2026-12-14T06:20:44Z",
+      "valid_through": "2026-12-17T06:20:44Z",
+      "policy_expired": false,
+      "verified_policy": {
+        "status": "current",
+        "funding": {
+          "per_opening_maximum": 750,
+          "maximum_per_home": 7500,
+          "deadline_months_from_invoice": 6
+        },
+        "technical_thresholds": {
+          "maximum_u_factor_metric": 1.22,
+          "minimum_home_age_years": 10,
+          "maximum_area_sqft": 3500,
+          "assessed_value_exclusive_max": 1200000
+        },
+        "income_exclusive_max_by_household_size": {
+          "1": 51100,
+          "2": 63600,
+          "3": 78200,
+          "4": 94900,
+          "5": 107600,
+          "6": 121400,
+          "7": 135100
+        },
+        "eligibility_rule": "fortis_income_account",
+        "version_id": "official-79e148684eb5b25c38d9"
+      },
+      "change_history": [
+        {
+          "at": "2026-12-14T06:20:44Z",
+          "previous_version": null,
+          "version_id": "official-79e148684eb5b25c38d9",
+          "changed_fields": [
+            "eligibility_rule",
+            "funding",
+            "income_exclusive_max_by_household_size",
+            "status",
+            "technical_thresholds"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fortisbc.com/rebates/detail/window-and-door-rebates-income-qualified",
+          "status": "official_verified",
+          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+        }
+      ]
+    },
+    {
+      "program_id": "cleanbc_esp",
+      "monitor_status": "official_verified",
+      "reason": null,
+      "status_override": "paused",
+      "quote_policy_override": "do_not_quote",
+      "last_verified_at": "2026-12-14T06:20:44Z",
+      "last_connection_at": "2026-12-14T06:20:44Z",
+      "valid_through": "2026-12-17T06:20:44Z",
+      "policy_expired": false,
+      "verified_policy": {
+        "status": "paused",
+        "funding": {},
+        "technical_thresholds": {},
+        "eligibility_rule": "paused_existing_terms",
+        "version_id": "official-3b6fec13e2e9f6ac4164"
+      },
+      "change_history": [
+        {
+          "at": "2026-12-14T06:20:44Z",
+          "previous_version": null,
+          "version_id": "official-3b6fec13e2e9f6ac4164",
+          "changed_fields": [
+            "eligibility_rule",
+            "funding",
+            "status",
+            "technical_thresholds"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://betterhomesbc.ca/learn-about-programs/energy-savings-program/",
+          "status": "official_verified",
+          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+        }
+      ]
+    },
+    {
+      "program_id": "federal_grant",
+      "monitor_status": "official_verified",
+      "reason": null,
+      "status_override": "closed",
+      "quote_policy_override": "do_not_quote",
+      "last_verified_at": "2026-12-14T06:20:44Z",
+      "last_connection_at": "2026-12-14T06:20:44Z",
+      "valid_through": "2026-12-17T06:20:44Z",
+      "policy_expired": false,
+      "verified_policy": {
+        "status": "closed",
+        "valid_until": "2025-12-31",
+        "funding": {},
+        "technical_thresholds": {},
+        "eligibility_rule": "closed_no_new_offers",
+        "version_id": "official-2058426a6029a874c63d"
+      },
+      "change_history": [
+        {
+          "at": "2026-12-14T06:20:44Z",
+          "previous_version": null,
+          "version_id": "official-2058426a6029a874c63d",
+          "changed_fields": [
+            "eligibility_rule",
+            "funding",
+            "status",
+            "technical_thresholds",
+            "valid_until"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/closed-canada-greener-homes-grant-0.html",
+          "status": "official_verified",
+          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+        }
+      ]
+    },
+    {
+      "program_id": "federal_loan",
+      "monitor_status": "official_verified",
+      "reason": null,
+      "status_override": "closed",
+      "quote_policy_override": "do_not_quote",
+      "last_verified_at": "2026-12-14T06:20:44Z",
+      "last_connection_at": "2026-12-14T06:20:44Z",
+      "valid_through": "2026-12-17T06:20:44Z",
+      "policy_expired": false,
+      "verified_policy": {
+        "status": "closed",
+        "valid_until": "2025-10-01",
+        "funding": {},
+        "technical_thresholds": {},
+        "eligibility_rule": "closed_approved_loans_only",
+        "version_id": "official-c298e3002a8d8259982a"
+      },
+      "change_history": [
+        {
+          "at": "2026-12-14T06:20:44Z",
+          "previous_version": null,
+          "version_id": "official-c298e3002a8d8259982a",
+          "changed_fields": [
+            "eligibility_rule",
+            "funding",
+            "status",
+            "technical_thresholds",
+            "valid_until"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/canada-greener-homes-loan.html",
+          "status": "official_verified",
+          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/eligible-retrofits-grant-amounts.html",
+          "status": "official_verified",
+          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+        }
+      ]
+    }
+  ]
+}
