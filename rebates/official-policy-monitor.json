@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0-public-rebate-monitor",
   "dataset_id": "lower-mainland-government-rebates-monitor",
-  "checked_at": "2026-12-14T06:20:44Z",
-  "last_successful_check_at": "2026-12-14T06:20:44Z",
-  "last_automatic_verification_at": "2026-12-14T06:20:44Z",
-  "next_scheduled_check_at": "2026-12-14T16:43:00Z",
+  "checked_at": "2026-12-15T13:02:05Z",
+  "last_successful_check_at": "2026-12-15T13:02:05Z",
+  "last_automatic_verification_at": "2026-12-15T13:02:05Z",
+  "next_scheduled_check_at": "2026-12-15T16:43:00Z",
   "schedule_timezone": "America/Vancouver",
   "policy_version_id": "official-05a4db6b1fbb17721368",
   "overall_status": "official_verified",
@@ -15,9 +15,9 @@
       "reason": null,
       "status_override": "current",
       "quote_policy_override": null,
-      "last_verified_at": "2026-12-14T06:20:44Z",
-      "last_connection_at": "2026-12-14T06:20:44Z",
-      "valid_through": "2026-12-17T06:20:44Z",
+      "last_verified_at": "2026-12-15T13:02:05Z",
+      "last_connection_at": "2026-12-15T13:02:05Z",
+      "valid_through": "2026-12-18T13:02:05Z",
       "policy_expired": false,
       "verified_policy": {
         "status": "current",
@@ -51,12 +51,12 @@
         {
           "url": "https://betterhomesbc.ca/learn-about-programs/home-renovation-rebate-program/home-renovation-rebate-program-requirements/",
           "status": "official_verified",
-          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+          "last_successful_fetch_at": "2026-12-15T13:02:05Z"
         },
         {
           "url": "https://www.bchydro.com/powersmart/residential/rebates-programs/home-renovation/renovating-windows-and-doors.html",
           "status": "official_verified",
-          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+          "last_successful_fetch_at": "2026-12-15T13:02:05Z"
         }
       ]
     },
@@ -66,9 +66,9 @@
       "reason": null,
       "status_override": "current",
       "quote_policy_override": null,
-      "last_verified_at": "2026-12-14T06:20:44Z",
-      "last_connection_at": "2026-12-14T06:20:44Z",
-      "valid_through": "2026-12-17T06:20:44Z",
+      "last_verified_at": "2026-12-15T13:02:05Z",
+      "last_connection_at": "2026-12-15T13:02:05Z",
+      "valid_through": "2026-12-18T13:02:05Z",
       "policy_expired": false,
       "verified_policy": {
         "status": "current",
@@ -113,7 +113,7 @@
         {
           "url": "https://www.fortisbc.com/rebates/detail/window-and-door-rebates-income-qualified",
           "status": "official_verified",
-          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+          "last_successful_fetch_at": "2026-12-15T13:02:05Z"
         }
       ]
     },
@@ -123,9 +123,9 @@
       "reason": null,
       "status_override": "paused",
       "quote_policy_override": "do_not_quote",
-      "last_verified_at": "2026-12-14T06:20:44Z",
-      "last_connection_at": "2026-12-14T06:20:44Z",
-      "valid_through": "2026-12-17T06:20:44Z",
+      "last_verified_at": "2026-12-15T13:02:05Z",
+      "last_connection_at": "2026-12-15T13:02:05Z",
+      "valid_through": "2026-12-18T13:02:05Z",
       "policy_expired": false,
       "verified_policy": {
         "status": "paused",
@@ -151,7 +151,7 @@
         {
           "url": "https://betterhomesbc.ca/learn-about-programs/energy-savings-program/",
           "status": "official_verified",
-          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+          "last_successful_fetch_at": "2026-12-15T13:02:05Z"
         }
       ]
     },
@@ -161,9 +161,9 @@
       "reason": null,
       "status_override": "closed",
       "quote_policy_override": "do_not_quote",
-      "last_verified_at": "2026-12-14T06:20:44Z",
-      "last_connection_at": "2026-12-14T06:20:44Z",
-      "valid_through": "2026-12-17T06:20:44Z",
+      "last_verified_at": "2026-12-15T13:02:05Z",
+      "last_connection_at": "2026-12-15T13:02:05Z",
+      "valid_through": "2026-12-18T13:02:05Z",
       "policy_expired": false,
       "verified_policy": {
         "status": "closed",
@@ -191,7 +191,7 @@
         {
           "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/closed-canada-greener-homes-grant-0.html",
           "status": "official_verified",
-          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+          "last_successful_fetch_at": "2026-12-15T13:02:05Z"
         }
       ]
     },
@@ -201,9 +201,9 @@
       "reason": null,
       "status_override": "closed",
       "quote_policy_override": "do_not_quote",
-      "last_verified_at": "2026-12-14T06:20:44Z",
-      "last_connection_at": "2026-12-14T06:20:44Z",
-      "valid_through": "2026-12-17T06:20:44Z",
+      "last_verified_at": "2026-12-15T13:02:05Z",
+      "last_connection_at": "2026-12-15T13:02:05Z",
+      "valid_through": "2026-12-18T13:02:05Z",
       "policy_expired": false,
       "verified_policy": {
         "status": "closed",
@@ -231,12 +231,12 @@
         {
           "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/canada-greener-homes-loan.html",
           "status": "official_verified",
-          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+          "last_successful_fetch_at": "2026-12-15T13:02:05Z"
         },
         {
           "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/eligible-retrofits-grant-amounts.html",
           "status": "official_verified",
-          "last_successful_fetch_at": "2026-12-14T06:20:44Z"
+          "last_successful_fetch_at": "2026-12-15T13:02:05Z"
         }
       ]
     }
